@@ -27,6 +27,7 @@ Il software è autonomo e concepito per fini didattici.
 Il software Todo deve:
 
 Creare nuovi promemoria;
+Visualizzare la lista di promemoria;
 Modificare i promemoria;
 Eliminare i promemoria;
 
